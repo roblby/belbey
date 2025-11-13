@@ -1,0 +1,193 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIKOO COMICS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">GIKOO COMICS</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Sobre Nosotros</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner" id="inicio">
+        <div class="banner-content">
+            <h1>El Universo del Cómic te Espera</h1>
+            <p>Explorá héroes, villanos y nuevas historias en GEEKOO COMICS.</p>
+            <a href="tienda.html" class="btn-banner">Ir a la Tienda</a>
+        </div>
+    </section>
+
+    <section id="nosotros" class="nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p>En <strong>GEEKOO COMICS</strong> somos fanáticos del cómic, del arte y las historias que inspiran. Nuestra misión es acercarte las mejores ediciones, colecciones exclusivas y merchandising del mundo geek.  
+        <br><br>Somos un espacio donde la pasión por los cómics cobra vida.</p>
+    </section>
+
+    <footer>
+        <p>© 2025 GIKOO COMICS -- Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html><style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #0e0e0e;
+    color: #f1f1f1;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #141414;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #e63946;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #f1f1f1;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e63946;
+}
+
+/* Banner */
+.banner {
+     background-image: url(https://cdn.shopify.com/s/files/1/1377/6983/files/360_F_561393131_v1hk83JSjAcmObbd4JrS1XSCs8Bu5R6w_large.jpg?v=1756148033);
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-content {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.banner h1 {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+.btn-banner {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #e63946;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-banner:hover {
+    background-color: #f75c68;
+}
+
+/* Sección Sobre Nosotros */
+.nosotros {
+    padding: 80px 60px;
+    background-color: #1a1a1a;
+    text-align: center;
+}
+
+.nosotros h2 {
+    color: #e63946;
+    margin-bottom: 20px;
+}
+
+/* Tienda */
+.tienda {
+    padding: 60px;
+    text-align: center;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.producto {
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: scale(1.03);
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.producto h3 {
+    margin: 15px 0 10px;
+    color: #fff;
+}
+
+.producto p {
+    color: #ccc;
+    font-weight: bold;
+}
+
+.producto button {
+    margin-top: 10px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.producto button:hover {
+    background-color: #f75c68;
+}
+
+/* Footer */
+footer {
+    background-color: #141414;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+    margin-top: 40px;
+}</style>
